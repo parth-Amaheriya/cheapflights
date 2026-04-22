@@ -1,0 +1,1852 @@
+[
+    {
+        "result_index": 0,
+        "airline": "SpiceJet",
+        "price": "₹ 4,742",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.x5nCaea0jgwGKc0KaBjUvw.5076.81b098f499e19d8a3518fb4420059c25&h=8993dbc4623a&sub=F-7195987730326107156E03551be8640&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M0",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 23:45 - BOM 01:05. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "23:45",
+                "arrival_time": "01:05",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            },
+            {
+                "label": "Leg 2: SpiceJet, BOM 00:25 - AMD 01:55. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "00:25",
+                "arrival_time": "01:55",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 1,
+        "airline": "SpiceJet",
+        "price": "₹ 5,223",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.x5nCaea0jgwGKc0KaBjUvw.5590.3414f5388535e8f41399394d6e035a35&h=298593e8b035&sub=F-7195987728165151436E03551be8640&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M1",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: SpiceJet, BOM 00:25 - AMD 01:55. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "00:25",
+                "arrival_time": "01:55",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 2,
+        "airline": "SpiceJet",
+        "price": "₹ 6,331",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.x5nCaea0jgwGKc0KaBjUvw.6776.f2adfbd32866bcfbcf141e54b9356f6e&h=e99d8b80e2ac&sub=F-7195987727458974557E0a6d9803f96&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M2",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: SpiceJet, BOM 16:35 - AMD 18:10. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "16:35",
+                "arrival_time": "18:10",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 35m"
+            }
+        ]
+    },
+    {
+        "result_index": 3,
+        "airline": "SpiceJet",
+        "price": "₹ 5,850",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.x5nCaea0jgwGKc0KaBjUvw.6262.d083df86e929f5343433fedd67e245a2&h=673a193cda5f&sub=F-7195987729761417201E0a6d9803f96&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M3",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 23:45 - BOM 01:05. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "23:45",
+                "arrival_time": "01:05",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            },
+            {
+                "label": "Leg 2: SpiceJet, BOM 16:35 - AMD 18:10. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "16:35",
+                "arrival_time": "18:10",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 35m"
+            }
+        ]
+    },
+    {
+        "result_index": 6,
+        "airline": "SpiceJet, IndiGo",
+        "price": "₹ 7,000",
+        "cabin": "Economy Cabin + Economy",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.7491.7b00ace43a67463f4aecb448eeb7ee2b&h=07bb3e0a242c&sub=F2588094630600617620E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M6",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: IndiGo, BOM 01:30 - AMD 02:50. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "01:30",
+                "arrival_time": "02:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 7,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 7,477",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8002.c88caaecd29874785216e29c3811658c&h=a29341a1ddbd&sub=F2588094630959089930E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M7",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 8,
+        "airline": "Air India",
+        "price": "₹ 7,569",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.8101.2453dc467e6b60051d3db8a0c3a47b7f&h=5e58dacabad7&sub=F5813619225361569453E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M8",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 12:00 - BOM 13:40. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:00",
+                "arrival_time": "13:40",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 9,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 8,161",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8734.29fd6b6b1d11d6cd7647ae23b3888a0d&h=004661b2d370&sub=F2588094629451092996E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M9",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 18:05 - AMD 19:20. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "18:05",
+                "arrival_time": "19:20",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            }
+        ]
+    },
+    {
+        "result_index": 10,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 6,696",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.7166.7d05b5704d79bbf6d61acd77478882da&h=584a90f4cef3&sub=F2588094629857295415E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M10",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 23:45 - BOM 01:05. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "23:45",
+                "arrival_time": "01:05",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 11,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 7,380",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.7898.80767d91cb69b506b4e93f86a9af9906&h=df3a7db3b4c7&sub=F2588094631397337607E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M11",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 23:45 - BOM 01:05. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "23:45",
+                "arrival_time": "01:05",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 18:05 - AMD 19:20. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "18:05",
+                "arrival_time": "19:20",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            }
+        ]
+    },
+    {
+        "result_index": 12,
+        "airline": "IndiGo, Air India",
+        "price": "₹ 8,157",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8730.1af8f3f81cc0c42076088188961332c2&h=05e8a005abf1&sub=F2588094631658411847E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M12",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 13,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 7,979",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8539.a2d05cfd59f8729ff56ddb25a90d1f12&h=bc8365c3927f&sub=F2588094627826318084E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M13",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 12:55 - AMD 14:15. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:55",
+                "arrival_time": "14:15",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 14,
+        "airline": "IndiGo, Air India",
+        "price": "₹ 8,841",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9462.17e235f36ec08a4f217822d2d788eafb&h=0546586e1557&sub=F2588094629969272393E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M14",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 18:05 - AMD 19:20. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "18:05",
+                "arrival_time": "19:20",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            }
+        ]
+    },
+    {
+        "result_index": 15,
+        "airline": "Air India",
+        "price": "₹ 8,544",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.9144.13563b4d9fbd52e8d8d36bbd8b08c46f&h=1e30014d8e02&sub=F5813619224621154692E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M15",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 08:45 - BOM 10:30. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "08:45",
+                "arrival_time": "10:30",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 45m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 16,
+        "airline": "IndiGo, Air India",
+        "price": "₹ 7,079",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.7576.efd724bf81568515d6deb94b5c200733&h=6e22a5371d25&sub=F2588094630377521275E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M16",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 01:15 - BOM 02:55. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "01:15",
+                "arrival_time": "02:55",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 17,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 7,979",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8539.48da1afa03791ee6ea083ce0703b7cd7&h=ddf71dc2b984&sub=F2588094628568130914E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M17",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 06:40 - AMD 07:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "06:40",
+                "arrival_time": "07:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 10m"
+            }
+        ]
+    },
+    {
+        "result_index": 18,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 7,198",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.7703.7446ddfa2640bc5e811e3e5d2da470fb&h=07e0243265a9&sub=F2588094630873990800E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M18",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 23:45 - BOM 01:05. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "23:45",
+                "arrival_time": "01:05",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 06:40 - AMD 07:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "06:40",
+                "arrival_time": "07:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 10m"
+            }
+        ]
+    },
+    {
+        "result_index": 19,
+        "airline": "IndiGo, Air India",
+        "price": "₹ 7,285",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.7796.5758c3da8f6a4bb2b87aebcebe20024e&h=8900a7b76d4f&sub=F2588094630593136469E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M19",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 23:30 - BOM 01:00. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "23:30",
+                "arrival_time": "01:00",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 20,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 7,198",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.7703.5e1d6affdd9a90945030413bd107bbc6&h=9acbc22a94a5&sub=F2588094628895534740E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M20",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 23:45 - BOM 01:05. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "23:45",
+                "arrival_time": "01:05",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 12:55 - AMD 14:15. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:55",
+                "arrival_time": "14:15",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 21,
+        "airline": "SpiceJet, IndiGo",
+        "price": "₹ 9,468",
+        "cabin": "Economy Cabin + Economy",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.10133.bad38648fde08aed11e4fbe29f7b4ec7&h=bd10d77e13b0&sub=F2588094630533516286E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M21",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: IndiGo, BOM 18:45 - AMD 20:00. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "18:45",
+                "arrival_time": "20:00",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            }
+        ]
+    },
+    {
+        "result_index": 22,
+        "airline": "Air India",
+        "price": "₹ 8,573",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.HceeID8kIYIMlOqRgOKZ7A.9174.4a45792ad00bc9cf1f0bab58010b8ec7&h=d6f2619799f0&sub=F4107850149604274853E06fe0625c8b&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M22",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 12:00 - BOM 13:40. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:00",
+                "arrival_time": "13:40",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 18:05 - AMD 19:20. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "18:05",
+                "arrival_time": "19:20",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            }
+        ]
+    },
+    {
+        "result_index": 23,
+        "airline": "Akasa Air, Air India",
+        "price": "₹ 8,786",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9402.cbe842840b57f918d2cad7271ed0a947&h=cc5c741ce4ef&sub=F2588094628670619062E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M23",
+        "legs": [
+            {
+                "label": "Leg 1: Akasa Air, AMD 10:20 - BOM 11:50. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "10:20",
+                "arrival_time": "11:50",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 24,
+        "airline": "Akasa Air",
+        "price": "₹ 7,127",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.x5nCaea0jgwGKc0KaBjUvw.7628.89a98013aba9cc3391d5470695a344c5&h=80a63b0e7fa7&sub=F-7195987726838536850E0d1c5b221cc&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M24",
+        "legs": [
+            {
+                "label": "Leg 1: Akasa Air, AMD 22:55 - BOM 00:10. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "22:55",
+                "arrival_time": "00:10",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            },
+            {
+                "label": "Leg 2: Akasa Air, BOM 08:10 - AMD 09:40. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "08:10",
+                "arrival_time": "09:40",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 25,
+        "airline": "IndiGo, SpiceJet",
+        "price": "₹ 8,703",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9314.6c9c9d423c7e00a7f405a0e90007ec7a&h=ce0e49707a26&sub=F2588094631029270157E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M25",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: SpiceJet, BOM 16:35 - AMD 18:10. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "16:35",
+                "arrival_time": "18:10",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 35m"
+            }
+        ]
+    },
+    {
+        "result_index": 26,
+        "airline": "Akasa Air, Air India",
+        "price": "₹ 7,712",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8253.7eb37a29c7d87fb370d880c9f0a7ce35&h=3c3ddda2e85c&sub=F2588094631796693909E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M26",
+        "legs": [
+            {
+                "label": "Leg 1: Akasa Air, AMD 22:55 - BOM 00:10. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "22:55",
+                "arrival_time": "00:10",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 27,
+        "airline": "Akasa Air, Air India",
+        "price": "₹ 8,396",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8985.9a51f503a5f8b2cc66f43b861cdaa337&h=03af0cd64304&sub=F2588094630305197935E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M27",
+        "legs": [
+            {
+                "label": "Leg 1: Akasa Air, AMD 22:55 - BOM 00:10. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "22:55",
+                "arrival_time": "00:10",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 18:05 - AMD 19:20. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "18:05",
+                "arrival_time": "19:20",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            }
+        ]
+    },
+    {
+        "result_index": 28,
+        "airline": "Air India",
+        "price": "₹ 8,063",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.8630.407918361d8cc55e3be09dab5d0f9596&h=47c55f3e406a&sub=F5813619227262903554E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M28",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 12:00 - BOM 13:40. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:00",
+                "arrival_time": "13:40",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 12:55 - AMD 14:15. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:55",
+                "arrival_time": "14:15",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 29,
+        "airline": "IndiGo, Air India",
+        "price": "₹ 8,659",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9267.de7169743200421705d6269f13db6531&h=6179c9253464&sub=F2588094627762640115E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M29",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 12:55 - AMD 14:15. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:55",
+                "arrival_time": "14:15",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 30,
+        "airline": "Akasa Air",
+        "price": "₹ 8,121",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.x5nCaea0jgwGKc0KaBjUvw.8692.7e5b217d6f72836c0f3d090447466c2d&h=4a03d2803976&sub=F-7195987726598466967E06e8ebcd9a9&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M30",
+        "legs": [
+            {
+                "label": "Leg 1: Akasa Air, AMD 10:20 - BOM 11:50. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "10:20",
+                "arrival_time": "11:50",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            },
+            {
+                "label": "Leg 2: Akasa Air, BOM 08:10 - AMD 09:40. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "08:10",
+                "arrival_time": "09:40",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 31,
+        "airline": "IndiGo",
+        "price": "₹ 8,693",
+        "cabin": "",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9303.bfa27de340a02aabe049b848e4df7d4a&h=caeefe741844&sub=F2588094631066814806E0caf150f08d&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M31",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: IndiGo, BOM 08:45 - AMD 10:10. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "08:45",
+                "arrival_time": "10:10",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            }
+        ]
+    },
+    {
+        "result_index": 32,
+        "airline": "Air India",
+        "price": "₹ 8,544",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.9144.a8fddc668458081cf255dff44964293d&h=5f31ae4c2bd7&sub=F5813619225367217706E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M32",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 14:55 - BOM 16:35. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "14:55",
+                "arrival_time": "16:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 15:30 - AMD 16:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "15:30",
+                "arrival_time": "16:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 33,
+        "airline": "SpiceJet, Akasa Air",
+        "price": "₹ 8,099",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8667.21b941a7b7504f70773bdd4d6731924a&h=ed57eb760e80&sub=F2588094629438782481E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M33",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Akasa Air, BOM 08:10 - AMD 09:40. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "08:10",
+                "arrival_time": "09:40",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 34,
+        "airline": "Air India",
+        "price": "₹ 8,063",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.8630.3439e4319bd15681bc88537dc7c6ae10&h=726ae86d7766&sub=F5813619227288837697E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M34",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 12:00 - BOM 13:40. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:00",
+                "arrival_time": "13:40",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 06:40 - AMD 07:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "06:40",
+                "arrival_time": "07:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 10m"
+            }
+        ]
+    },
+    {
+        "result_index": 35,
+        "airline": "SpiceJet, Air India",
+        "price": "₹ 8,232",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8810.c0a8c9c8a7dba39b900bf3e62eab70ea&h=0ca13b595b0f&sub=F2588094629548241759E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M35",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 09:55 - AMD 11:25. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "09:55",
+                "arrival_time": "11:25",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 36,
+        "airline": "Air India, SpiceJet",
+        "price": "₹ 8,477",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9072.0666b8450200253bccbc13214cd436f6&h=be049dd6b34f&sub=F2588094631322230378E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M36",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 12:00 - BOM 13:40. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:00",
+                "arrival_time": "13:40",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: SpiceJet, BOM 16:35 - AMD 18:10. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "16:35",
+                "arrival_time": "18:10",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 35m"
+            }
+        ]
+    },
+    {
+        "result_index": 37,
+        "airline": "SpiceJet, IndiGo",
+        "price": "₹ 8,291",
+        "cabin": "Economy Cabin + Economy",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8873.ccee9168e93c8d07269bf71371445352&h=caeb0ae181a1&sub=F2588094631869764558E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M37",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 10:10 - BOM 11:35. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "10:10",
+                "arrival_time": "11:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: IndiGo, BOM 08:45 - AMD 10:10. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "08:45",
+                "arrival_time": "10:10",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            }
+        ]
+    },
+    {
+        "result_index": 38,
+        "airline": "SpiceJet, Akasa Air",
+        "price": "₹ 7,318",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.7831.559730afa27761f5b208cc394aef2f3b&h=d96d2d1f84b5&sub=F2588094630244388051E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M38",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 23:45 - BOM 01:05. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "23:45",
+                "arrival_time": "01:05",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            },
+            {
+                "label": "Leg 2: Akasa Air, BOM 08:10 - AMD 09:40. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "08:10",
+                "arrival_time": "09:40",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 39,
+        "airline": "IndiGo, Air India",
+        "price": "₹ 8,659",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9267.0332538caae23a233e8ed6408dd3dd83&h=e45aabcdb907&sub=F2588094629186927236E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M39",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 06:40 - AMD 07:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "06:40",
+                "arrival_time": "07:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 10m"
+            }
+        ]
+    },
+    {
+        "result_index": 40,
+        "airline": "SpiceJet, IndiGo",
+        "price": "₹ 7,510",
+        "cabin": "Economy Cabin + Economy",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8037.5b46d5118a9b7dd802b9b6884712daf8&h=8b90a3fc4141&sub=F2588094631806192599E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M40",
+        "legs": [
+            {
+                "label": "Leg 1: SpiceJet, AMD 23:45 - BOM 01:05. Select to show all results with this leg.",
+                "carrier": "SpiceJet",
+                "departure_time": "23:45",
+                "arrival_time": "01:05",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            },
+            {
+                "label": "Leg 2: IndiGo, BOM 08:45 - AMD 10:10. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "08:45",
+                "arrival_time": "10:10",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            }
+        ]
+    },
+    {
+        "result_index": 41,
+        "airline": "Akasa Air, Air India",
+        "price": "₹ 9,288",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9940.f3bb73f4aef9ae2b0641f89b7033e720&h=2c61b3716fe4&sub=F2588094630814159667E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M41",
+        "legs": [
+            {
+                "label": "Leg 1: Akasa Air, AMD 10:20 - BOM 11:50. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "10:20",
+                "arrival_time": "11:50",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 12:55 - AMD 14:15. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:55",
+                "arrival_time": "14:15",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 42,
+        "airline": "Akasa Air, Air India",
+        "price": "₹ 8,214",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8791.45f6bb3a95994cb65f31bb9eb8651f99&h=ba54e27c65aa&sub=F2588094628286882805E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M42",
+        "legs": [
+            {
+                "label": "Leg 1: Akasa Air, AMD 22:55 - BOM 00:10. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "22:55",
+                "arrival_time": "00:10",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 12:55 - AMD 14:15. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:55",
+                "arrival_time": "14:15",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 43,
+        "airline": "Air India",
+        "price": "₹ 8,345",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.8931.857a381b32b86bfc7ec5ea47698063c1&h=0248f7426596&sub=F5813619225505061090E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M43",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 12:00 - BOM 13:40. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:00",
+                "arrival_time": "13:40",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 09:55 - AMD 11:25. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "09:55",
+                "arrival_time": "11:25",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 44,
+        "airline": "IndiGo",
+        "price": "₹ 7,680",
+        "cabin": "",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8219.c84a97fb2ea9f43e5cb6c2638f0fb53b&h=e7c977aeeca8&sub=F2588094629977138192E0caf150f08d&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M44",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: IndiGo, BOM 01:30 - AMD 02:50. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "01:30",
+                "arrival_time": "02:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 45,
+        "airline": "Akasa Air, Air India",
+        "price": "₹ 8,214",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8791.1c556c27115f942bd81e59d6a6c1d768&h=c4f2291fa5f6&sub=F2588094631600455606E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M45",
+        "legs": [
+            {
+                "label": "Leg 1: Akasa Air, AMD 22:55 - BOM 00:10. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "22:55",
+                "arrival_time": "00:10",
+                "arrival_day_offset": "+1",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 15m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 06:40 - AMD 07:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "06:40",
+                "arrival_time": "07:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 10m"
+            }
+        ]
+    },
+    {
+        "result_index": 46,
+        "airline": "Air India",
+        "price": "₹ 9,036",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.9671.22f611889f2bf6ea426fb0defdd751ab&h=b495bd3f0a7e&sub=F5813619224578905323E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M46",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 08:45 - BOM 10:30. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "08:45",
+                "arrival_time": "10:30",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 45m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 06:40 - AMD 07:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "06:40",
+                "arrival_time": "07:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 10m"
+            }
+        ]
+    },
+    {
+        "result_index": 47,
+        "airline": "IndiGo, Air India",
+        "price": "₹ 8,912",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9538.1a4780c9db7596a2d584126db6e0012d&h=664d8286f8df&sub=F2588094628147475000E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M47",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 09:55 - AMD 11:25. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "09:55",
+                "arrival_time": "11:25",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 48,
+        "airline": "Air India",
+        "price": "₹ 9,036",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.9671.e94cc4ae02c0761904561d3f3f74d0bd&h=322fc75f7c8c&sub=F5813619227816130804E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M48",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 14:55 - BOM 16:35. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "14:55",
+                "arrival_time": "16:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 06:40 - AMD 07:50. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "06:40",
+                "arrival_time": "07:50",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 10m"
+            }
+        ]
+    },
+    {
+        "result_index": 49,
+        "airline": "IndiGo, Akasa Air",
+        "price": "₹ 8,779",
+        "cabin": "Economy + Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.9395.5e3c46fcd245a91ee9afe8ab237dcbc4&h=8cae97a17333&sub=F2588094629661883457E0abb0512023&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M49",
+        "legs": [
+            {
+                "label": "Leg 1: IndiGo, AMD 10:55 - BOM 12:20. Select to show all results with this leg.",
+                "carrier": "IndiGo",
+                "departure_time": "10:55",
+                "arrival_time": "12:20",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 25m"
+            },
+            {
+                "label": "Leg 2: Akasa Air, BOM 08:10 - AMD 09:40. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "08:10",
+                "arrival_time": "09:40",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    },
+    {
+        "result_index": 50,
+        "airline": "Air India",
+        "price": "₹ 9,036",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.JbQYl1by-VpGlZbhDkKXuw.9671.0f8b84c4159f8b577ecc8eec72ad69f2&h=ef36d48d67bf&sub=F5813619226501206723E0aaaf8426a4&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M50",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 14:55 - BOM 16:35. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "14:55",
+                "arrival_time": "16:35",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Air India, BOM 12:55 - AMD 14:15. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:55",
+                "arrival_time": "14:15",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 20m"
+            }
+        ]
+    },
+    {
+        "result_index": 51,
+        "airline": "Air India, Akasa Air",
+        "price": "₹ 8,334",
+        "cabin": "Economy Cabin",
+        "booking_url": "/book/flight?code=rJEiBl_xdD.oR5ApvMcHjMzSxoh16AsVw.8919.05143340f18276d83a89b510ae80d869&h=f9d3bd397a6b&sub=F2588094628409582697E0c3eb1beab6&bucket=ALL_OPTIONS&pageOrigin=F..RP.FE.M51",
+        "legs": [
+            {
+                "label": "Leg 1: Air India, AMD 12:00 - BOM 13:40. Select to show all results with this leg.",
+                "carrier": "Air India",
+                "departure_time": "12:00",
+                "arrival_time": "13:40",
+                "arrival_day_offset": "",
+                "origin_code": "AMD",
+                "origin_airport": "Ahmedabad",
+                "destination_code": "BOM",
+                "destination_airport": "Chhatrapati Shivaji Intl",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 40m"
+            },
+            {
+                "label": "Leg 2: Akasa Air, BOM 08:10 - AMD 09:40. Select to show all results with this leg.",
+                "carrier": "Akasa Air",
+                "departure_time": "08:10",
+                "arrival_time": "09:40",
+                "arrival_day_offset": "",
+                "origin_code": "BOM",
+                "origin_airport": "Chhatrapati Shivaji Intl",
+                "destination_code": "AMD",
+                "destination_airport": "Ahmedabad",
+                "stops": "direct",
+                "layover": "",
+                "duration": "1h 30m"
+            }
+        ]
+    }
+]
